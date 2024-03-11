@@ -46,11 +46,21 @@ Once it is nstalled you can check the success with:
 
 ## Additional points to consider 
 **Security Practices:**
+
 Ensuring that your development and deployment processes include best practices for security is crucial. This includes securing your application code, and databases, and implementing proper user authentication and authorization practices.
-Environment Management: Use environment variables and configuration files to manage different settings for development, testing, and production environments securely.
+
+**Environment Management:** 
+
+Use environment variables and configuration files to manage different settings for development, testing, and production environments securely.
+
 **Responsive Design Tools and Libraries:**
+
 Consider using CSS frameworks like Bootstrap or utility-first CSS frameworks like Tailwind CSS for responsive design, making your web app adaptable to various screen sizes and devices.
+
 **Accessibility Tools:**
+
 Ensure your web app is accessible to all users, including those with disabilities. Tools like Axe or Lighthouse can help audit and provide feedback on accessibility compliance.
+
 **State Management for Complex Applications:**
-For complex applications with React, you might need more sophisticated state management solutions beyond React's context API, such as Redux or MobX, especially when dealing with global state that needs to be shared across many components.
+
+For complex applications with React, you might need more sophisticated state management solutions beyond React's context API, such as Redux or MobX, especially when dealing with a global state that needs to be shared across many components.
