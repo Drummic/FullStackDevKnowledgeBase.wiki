@@ -1,2 +1,2 @@
 # navigation 
-## main - page | overview
+## main - page 
