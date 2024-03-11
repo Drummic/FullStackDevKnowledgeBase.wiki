@@ -1,3 +1,4 @@
+# Introduction 
 ## What is needed? 
 * a free coding editor 
 * js libraries 
@@ -30,7 +31,7 @@ I wanted to have something in place which is:
 4. quick to setup 
 5. low or non-cost at the starting level 
  
-
+# Installation 
 ## Windows 11
 ### Visual Studio Code 
 ### NodeJs 
@@ -44,7 +45,7 @@ Once it is nstalled you can check the success with:
 * fro the npm type `npm -v` I got: `10.2.4`
 
 
-## Additional points to consider 
+# Additional points to consider 
 **Security Practices:**
 
 Ensuring that your development and deployment processes include best practices for security is crucial. This includes securing your application code, and databases, and implementing proper user authentication and authorization practices.
